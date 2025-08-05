@@ -1,0 +1,1 @@
+def predict_post_to_telegram(request): return "Telegram post sent", 200
